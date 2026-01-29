@@ -6,10 +6,11 @@ public class HistoryOperation {
     private double result;
     private String type;
 
-    public HistoryOperation(double a, double b, String type) {
+    public HistoryOperation(double a, double b, String type, double result) {
         this.a = a;
         this.b = b;
         this.type = type;
+        this.result = result;
     }
 
     public double getA() {

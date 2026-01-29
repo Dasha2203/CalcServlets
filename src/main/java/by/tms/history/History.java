@@ -12,7 +12,7 @@ public class History {
 
     public static History getInstance() {
         if (Objects.isNull(instance)) {
-            return new History();
+            instance = new History();
         }
 
         return History.instance;

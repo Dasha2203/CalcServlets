@@ -1,7 +1,7 @@
 package by.tms.operations;
 
 public class OperationFactory {
-    public Operation getOperation(String type) {
+    public static Operation getOperation(String type) {
         return switch (type) {
             case "multi" -> new Multiplication();
             case "add" -> new Addition();
