@@ -1,4 +1,4 @@
-package by.tms.operations;
+package by.tms.model.operations;
 
 public class Division implements Operation {
     @Override

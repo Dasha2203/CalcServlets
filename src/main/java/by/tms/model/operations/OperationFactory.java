@@ -1,4 +1,4 @@
-package by.tms.operations;
+package by.tms.model.operations;
 
 public class OperationFactory {
     public static Operation getOperation(String type) {

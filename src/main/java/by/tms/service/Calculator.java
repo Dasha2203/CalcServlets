@@ -1,7 +1,7 @@
-package by.tms;
+package by.tms.service;
 
-import by.tms.operations.Operation;
-import by.tms.operations.OperationFactory;
+import by.tms.model.operations.Operation;
+import by.tms.model.operations.OperationFactory;
 
 public class Calculator {
     public static double calculate(double a, double b, String operator) {

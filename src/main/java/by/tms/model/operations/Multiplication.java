@@ -1,4 +1,4 @@
-package by.tms.operations;
+package by.tms.model.operations;
 
 public class Multiplication implements Operation{
     @Override

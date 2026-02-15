@@ -1,4 +1,4 @@
-package by.tms.operations;
+package by.tms.model.operations;
 
 public interface Operation {
     double calculate(double a, double b);
